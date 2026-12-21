@@ -1,12 +1,261 @@
-<!doctype html>
-<html lang="sr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Јануар 2027 · За Рајку</title><style>body{margin:0;font-family:system-ui,sans-serif;background:#fbf6ee;color:#222;text-align:center}
-main{max-width:640px;margin:auto;padding:40px 20px}h1{font-size:56px;margin:10px 0;color:var(--a)}
-p{font-size:26px;line-height:1.4}.big{font-size:90px}
-nav a{display:inline-block;margin:6px;padding:12px 16px;border-radius:14px;background:#fff;color:var(--a);font-size:22px;text-decoration:none;box-shadow:0 2px 6px rgba(0,0,0,.1)}
-.back{display:inline-block;margin-top:30px;font-size:20px;color:var(--a)}</style></head><body style="--a:#8a5a1c"><main>
-<div class="big">💌</div><h1>Јануар 2027</h1>
-<!-- ПОРУКА ЗА ЈАНУАР: овде упиши текст, слику или видео -->
-<p>Драга мама,<br>порука за овај месец стиже ускоро!</p>
-<p>Воле те Реља, Сташа, Нина и Филип ♥</p>
-<a class="back" href="./">← сви месеци</a>
-</main></body></html>
+<!DOCTYPE html><html lang="sr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1f4e8c"><title>Јануар 2027 · за маму</title><style>:root{--acc:#1f4e8c;--acc2:#5b8fd0;--bg:#d9e6f6}@font-face{font-family:Rubik;src:url(fonts/Rubik.ttf);font-weight:300 900}
+@font-face{font-family:Caveat;src:url(fonts/Caveat.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Rubik,system-ui,sans-serif;background:var(--bg);color:#2b2f36;font-size:18px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.hero{position:relative;height:72vh;min-height:430px;max-height:640px;overflow:hidden;border-radius:0 0 34px 34px}
+.hero img{width:100%;height:100%;object-fit:cover}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.shade{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 45%,color-mix(in srgb,var(--acc) 85%,#000) 100%)}
+.ht{position:absolute;left:24px;right:24px;bottom:26px;color:#fff}
+.yr{font-weight:700;letter-spacing:6px;font-size:15px;opacity:.9}
+h1{font-weight:800;font-size:60px;line-height:1;letter-spacing:1px}
+.cap{font-family:Caveat;font-size:27px;margin-top:4px}
+main{max-width:520px;margin:0 auto;padding:0 16px 40px}
+section{margin-top:18px}
+.card{background:#fff;border-radius:24px;padding:20px;box-shadow:0 4px 18px rgba(0,0,0,.06)}
+.hi{margin-top:-30px;position:relative}
+.hello{font-family:Caveat;font-size:30px;color:var(--acc);line-height:1}
+h2{font-size:23px;font-weight:700;color:var(--acc);margin-bottom:4px}
+section>h2{padding-left:4px}
+.sub{color:#6b7280;font-size:16px;margin-bottom:12px}
+.days{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 10px;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.day{flex:0 0 84%;scroll-snap-align:center;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.07)}
+.day .ph{position:relative;aspect-ratio:4/3.4;background:#eee}
+.day img{width:100%;height:100%;object-fit:cover;filter:sepia(.08)}
+.dn{position:absolute;top:12px;left:12px;background:#fff;color:var(--acc);border-radius:16px;padding:4px 12px;font-weight:800;font-size:26px;line-height:1.1;text-align:center}
+.dn small{display:block;font-size:12px;font-weight:600;letter-spacing:1px;color:#888}
+.day h3{font-size:21px;padding:14px 18px 0;color:var(--acc)}
+.day p{padding:2px 18px 18px;color:#4b5563}
+.day.today{outline:3px solid var(--acc2)}
+.dots{display:flex;justify-content:center;gap:7px}
+.dots i{width:8px;height:8px;border-radius:50%;background:color-mix(in srgb,var(--acc) 25%,#fff)}
+.dots i.on{background:var(--acc);width:22px;border-radius:5px}
+.fam{display:flex;gap:16px;align-items:center;background:linear-gradient(120deg,var(--acc),var(--acc2));color:#fff}
+.famv{flex:0 0 58px;height:58px;border-radius:50%;background:rgba(255,255,255,.25);display:grid;place-items:center}
+.famv svg{width:30px}
+.fam strong{display:block;font-size:18px;line-height:1.25}.fam span{font-family:Caveat;font-size:22px;opacity:.95}
+#br{width:100%;max-width:300px;aspect-ratio:1;display:block;margin:0 auto;cursor:pointer;touch-action:manipulation}
+.brl{text-align:center;font-weight:700;color:var(--acc);font-size:22px;min-height:33px}
+.exh{font-size:20px;margin-bottom:6px}
+.ex,.hol{list-style:none}
+.ex li,.hol li{display:flex;gap:14px;padding:12px 0;border-top:1px solid #eef0f3}
+.ex li:first-child,.hol li:first-child{border-top:0}
+.ex i{flex:0 0 38px;height:38px;border-radius:50%;background:var(--bg);color:var(--acc);font-style:normal;font-weight:800;display:grid;place-items:center;font-size:19px}
+.ex strong,.hol strong{display:block;font-size:18px}.ex span,.hol span{color:#6b7280;font-size:16px}
+.hol b{flex:0 0 46px;color:var(--acc);font-size:22px;font-weight:800}
+.yt{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;margin-top:8px}
+.yt img,.yt iframe{width:100%;height:100%;object-fit:cover;border:0;display:block}
+.yt button{position:absolute;inset:0;margin:auto;width:76px;height:54px;border:0;background:none;cursor:pointer}
+.vt{font-weight:600;margin-top:10px;line-height:1.3}.vt small{display:block;color:#6b7280;font-weight:400;font-size:15px}
+.quote{margin:26px 8px 8px;text-align:center}
+.quote p{font-family:Caveat;font-size:31px;line-height:1.15;color:var(--acc)}
+.quote cite{display:block;margin-top:8px;font-style:normal;font-size:15px;letter-spacing:2px;color:#6b7280;text-transform:uppercase}
+.scr{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/4.4;touch-action:none}
+.scr img,.scr canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.acap{font-family:Caveat;font-size:26px;text-align:center;margin-top:8px;color:var(--acc)}
+.bd{text-align:center;background:color-mix(in srgb,var(--acc2) 14%,#fff)}
+.bd .big{font-size:64px;font-weight:800;color:var(--acc);line-height:1}
+.bd .who{font-family:Caveat;font-size:28px;color:var(--acc)}
+.bd button{margin-top:12px;border:0;background:var(--acc);color:#fff;font:600 17px Rubik;padding:12px 22px;border-radius:30px}
+footer{text-align:center;margin-top:30px}
+.sig{font-family:Caveat;font-size:25px;color:var(--acc)}
+nav{display:flex;justify-content:space-between;gap:8px;margin-top:16px}
+nav a{flex:1;background:#fff;border-radius:30px;padding:13px 6px;color:var(--acc);text-decoration:none;font-weight:600;font-size:16px}
+#cf{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
+
+.ex li{align-items:center}
+.fw{position:relative;flex:0 0 92px;height:104px;background:var(--bg);border-radius:18px;display:grid;place-items:center}
+.fw .fig{width:84px;height:98px}
+.fw i{position:absolute;top:-6px;left:-6px;flex:none;width:30px;height:30px;font-size:16px;background:var(--acc);color:#fff;border:3px solid #fff}
+.sh{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sh .fig{flex:0 0 78px;height:92px;background:var(--bg);border-radius:18px;padding:4px}
+.kd,.pl{display:flex;gap:14px;align-items:center;margin-top:8px;background:var(--bg);border-radius:18px;padding:14px;text-decoration:none;color:inherit}
+.kd span{font-size:34px}.pl span{flex:0 0 46px;height:46px;border-radius:50%;background:#f96854;color:#fff;display:grid;place-items:center;font-size:18px}
+.kd strong,.pl strong{display:block;line-height:1.3}.kd em,.pl em{font-family:Caveat;font-style:normal;font-size:22px;color:var(--acc)}
+
+.cof{background:linear-gradient(160deg,#fff7ec,#fff);text-align:center}
+.cup{font-size:42px;line-height:1}.cof h2{color:#7a4a24}
+.topic{background:#f6e7d4;border-radius:18px;padding:14px;margin-top:8px}.topic small{display:block;color:#7a4a24;letter-spacing:1px;text-transform:uppercase;font-size:12px;font-weight:700}
+.topic strong{font-size:19px;line-height:1.3;display:block;margin-top:4px}
+.treat{font-family:Caveat;font-size:24px;color:#7a4a24;margin-top:8px}
+
+.pad{padding-left:4px}
+.exs{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 12px;scrollbar-width:none}.exs::-webkit-scrollbar{display:none}
+.exc{flex:0 0 80%;scroll-snap-align:center;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.07);display:flex;flex-direction:column}
+.exi{position:relative;aspect-ratio:4/4.6;background:#eee}.exi img{width:100%;height:100%;object-fit:cover}
+.exn{position:absolute;top:12px;left:12px;background:#fff;color:var(--acc);font-weight:800;border-radius:14px;padding:3px 11px;font-size:15px}
+.tm{position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.35);opacity:0;transition:opacity .3s;pointer-events:none}
+.tm svg{position:absolute;width:62%;transform:rotate(-90deg)}.tm circle{fill:none;stroke:rgba(255,255,255,.35);stroke-width:7}
+.tm .pr{stroke:#fff;stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:0}
+.tm b{color:#fff;font-size:54px;font-weight:800}
+.exc.run .tm{opacity:1}
+.exc h3{font-size:21px;color:var(--acc);padding:14px 18px 0}.exc p{padding:2px 18px 0;color:#4b5563;flex:1}
+.go{margin:14px 18px 18px;border:0;border-radius:30px;background:var(--acc);color:#fff;font:600 18px Rubik;padding:14px}
+.exc.run .go{background:#e5e7eb;color:#374151}.exc.done .go{background:var(--acc2)}
+.stack{position:relative;height:430px;margin:6px 10px 0;touch-action:pan-y}
+.ph2{position:absolute;inset:0;background:#fff;padding:10px 10px 44px;border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.15);transform:rotate(var(--r));transition:transform .35s,opacity .35s;will-change:transform}
+.ph2 img{width:100%;height:100%;object-fit:cover;border-radius:2px;pointer-events:none}
+.cnt{text-align:center;font-weight:700;color:var(--acc);margin-top:14px}
+.cred{font-size:12px;color:#9ca3af;margin-bottom:6px}
+
+.intro{position:fixed;inset:0;z-index:50;background:linear-gradient(to bottom,var(--bg),color-mix(in srgb,var(--bg) 45%,#fff));display:grid;place-items:center;color:var(--acc);transition:opacity .8s,transform .8s}
+.intro.out{opacity:0;transform:scale(1.06);pointer-events:none}
+.intro canvas{position:absolute;inset:0;width:100%;height:100%}
+.ic{position:relative;text-align:center}
+.iy{display:block;letter-spacing:10px;font-weight:700;font-size:16px;color:var(--acc2);opacity:0;animation:fu .8s 2.9s forwards}
+.im{font-family:Rubik;font-weight:800;font-size:66px;line-height:1.1;margin-top:4px;white-space:nowrap}
+.il{display:inline-block;opacity:0;transform:scale(.6);filter:blur(6px);animation:lt .7s cubic-bezier(.2,1.4,.4,1) forwards}
+.im .lt>svg{opacity:0;transition:opacity .5s}.landed .im .lt>svg{opacity:1}
+.ig{font-family:Caveat;font-size:40px;opacity:0;animation:fu 1s 3.2s forwards}
+.bigm{position:absolute;left:50%;top:50%;width:150px;height:150px;margin:-75px 0 0 -75px;transform:scale(0) rotate(-20deg);animation:gr 1.1s .2s cubic-bezier(.2,1.5,.4,1) forwards;transition:transform 1s cubic-bezier(.6,0,.25,1),opacity .4s;transform-origin:center}
+.isk{position:absolute;bottom:34px;font-size:14px;color:var(--acc);opacity:0;animation:fu 1s 3.4s forwards;letter-spacing:1px}
+@keyframes gr{to{transform:scale(1) rotate(0)}}
+@keyframes lt{to{opacity:1;transform:none;filter:none}}@keyframes fu{from{opacity:0;transform:translateY(10px)}to{opacity:.95;transform:none}}
+.hero img{transform:scale(1.15);transition:transform 6s ease-out}.ready .hero img{transform:scale(1)}
+
+.todo{margin:10px 4px 0;border:2px dashed #e0a43a;background:#fff8ea;border-radius:16px;padding:12px 14px;color:#7a5200;font-size:15px;line-height:1.4}
+.todo b{display:block;font-size:16px;margin-bottom:2px}.todo span{display:block}
+.todo.sm{margin:0 18px 16px;padding:8px 12px;font-size:14px}
+.acap+.todo.sm{margin:8px 0 0}
+
+.bchs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.bch{border:2px solid var(--bg);background:#fff;color:var(--acc);font:600 15px Rubik;padding:8px 11px;border-radius:24px}
+.bch.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.brl{font-size:22px!important;font-weight:700!important}
+
+.bhow{background:var(--bg);border-radius:16px;padding:12px 14px 12px 34px;margin-top:6px}
+.bhow ol{margin:0;color:#374151;font-size:16px}.bhow li{margin:3px 0}
+</style></head><body data-m="1" data-fx="snow">
+<div id="intro" class="intro"><canvas id="ifx"></canvas><div class="ic"><span class="iy">2027</span><h1 class="im" id="imn"><span class="il" style="animation-delay:1.80s">Ј</span><span class="il" style="animation-delay:1.87s"><svg class="lt" viewBox="0 -935 735 1185" style="height:1.185em;width:0.735em;vertical-align:-0.25em;overflow:visible;margin-right:0.5mm"><g transform="scale(1,-1)"><path d="M26 0Q17 0 11.0 6.5Q5 13 5 22Q5 26 6 29L234 669Q238 680 248.0 690.0Q258 700 276 700H459Q478 700 488.0 690.0Q498 680 501 669L730 29Q731 26 731 22Q731 13 724.5 6.5Q718 0 709 0H555Q538 0 530.0 8.0Q522 16 519 23L488 107H247L216 23Q213 16 205.5 8.0Q198 0 180 0Z" fill="var(--acc)"/></g><svg x="226" y="-580" width="283" height="428" viewBox="0 0 100 100" overflow="visible"><path d="M50 2C58 8 62 14 58 20C68 18 72 26 64 32C76 32 78 42 68 46C78 50 76 62 64 60C70 70 62 78 54 72L53 96L47 96L46 72C38 78 30 70 36 60C24 62 22 50 32 46C22 42 24 32 36 32C28 26 32 18 42 20C38 14 42 8 50 2Z" fill="var(--bg)"/><path d="M50 14V90" stroke="color-mix(in srgb,var(--acc) 30%,var(--bg))" stroke-width="3" stroke-linecap="round"/></svg></svg></span><span class="il" style="animation-delay:1.94s">Н</span><span class="il" style="animation-delay:2.01s">У</span><span class="il" style="animation-delay:2.08s">А</span><span class="il" style="animation-delay:2.15s"><svg class="lt" viewBox="0 -935 691 1185" style="height:1.185em;width:0.691em;vertical-align:-0.25em;overflow:visible;margin-right:0.5mm"><g transform="scale(1,-1)"><path d="M88 0Q78 0 70.0 7.5Q62 15 62 26V674Q62 685 70.0 692.5Q78 700 88 700H380Q467 700 531.5 674.0Q596 648 632.0 595.0Q668 542 668 462Q668 382 632.0 330.5Q596 279 531.5 255.0Q467 231 380 231H285V26Q285 15 277.5 7.5Q270 0 259 0Z" fill="var(--acc)"/></g><svg x="220" y="-593" width="287" height="256" viewBox="0 0 100 100" overflow="visible"><path d="M50 2C58 8 62 14 58 20C68 18 72 26 64 32C76 32 78 42 68 46C78 50 76 62 64 60C70 70 62 78 54 72L53 96L47 96L46 72C38 78 30 70 36 60C24 62 22 50 32 46C22 42 24 32 36 32C28 26 32 18 42 20C38 14 42 8 50 2Z" fill="var(--bg)"/><path d="M50 14V90" stroke="color-mix(in srgb,var(--acc) 30%,var(--bg))" stroke-width="3" stroke-linecap="round"/></svg></svg></span></h1><p class="ig">за маму ♥</p></div><svg id="bigm" class="bigm" viewBox="0 0 100 100" overflow="visible"><path d="M50 2C58 8 62 14 58 20C68 18 72 26 64 32C76 32 78 42 68 46C78 50 76 62 64 60C70 70 62 78 54 72L53 96L47 96L46 72C38 78 30 70 36 60C24 62 22 50 32 46C22 42 24 32 36 32C28 26 32 18 42 20C38 14 42 8 50 2Z" fill="var(--acc)"/><path d="M50 14V90" stroke="var(--acc)" stroke-width="3" stroke-linecap="round"/></svg><p class="isk">додирни за даље</p></div>
+<header class="hero"><img src="img/cal01.jpg" alt=""><canvas id="fx"></canvas><div class="shade"></div><div class="ht"><span class="yr">2027</span><h1>Јануар</h1><p class="cap">Успомена која греје ♥</p></div></header>
+<main>
+<section class="card hi"><p class="hello">Драга мама,</p><p>ово је твоја страница за јануар. Сваки дан нешто мало, само за тебе.</p></section>
+<section><h2>Данас</h2><div class="days" id="days"><article class="day" data-d="1"><div class="ph"><img src="img/old1.jpg" alt="" loading="lazy"><span class="dn">1.<small>јан</small></span></div><h3>Срећна Нова година!</h3><p>Пре прве кафе, једна чаша воде. Мали почетак за целу годину.</p><p class="todo sm">📝 Ко је на слици, које године?</p></article><article class="day" data-d="2"><div class="ph"><img src="img/bike.jpg" alt="" loading="lazy"><span class="dn">2.<small>јан</small></span></div><h3>Мало покрета</h3><p>Десет кругова раменима напред, па десет назад.</p></article><article class="day" data-d="3"><div class="ph"><img src="img/old3.jpg" alt="" loading="lazy"><span class="dn">3.<small>јан</small></span></div><h3>Један позив</h3><p>Позови некога ко ти недостаје. Само да чујеш глас.</p><p class="todo sm">📝 Ко је на слици, које године?</p></article><article class="day" data-d="4"><div class="ph"><img src="img/old4.jpg" alt="" loading="lazy"><span class="dn">4.<small>јан</small></span></div><h3>Шетња без журбе</h3><p>Двадесет минута напољу, без телефона у руци.</p><p class="todo sm">📝 Ко је на слици, које године?</p></article><article class="day" data-d="5"><div class="ph"><img src="img/old5.jpg" alt="" loading="lazy"><span class="dn">5.<small>јан</small></span></div><h3>Три удаха</h3><p>Пре спавања: удах на нос, полако, па дуг издах.</p><p class="todo sm">📝 Ко је на слици, које године?</p></article><article class="day" data-d="6"><div class="ph"><img src="img/kuvari.jpg" alt="" loading="lazy"><span class="dn">6.<small>јан</small></span></div><h3>Бадњи дан</h3><p>Мир у кући и топла соба. Хвала за све ове године.</p></article><article class="day" data-d="7"><div class="ph"><img src="img/relja.jpg" alt="" loading="lazy"><span class="dn">7.<small>јан</small></span></div><h3>Христос се роди!</h3><p>Срећан Божић, мама! ✨</p></article></div><div class="dots" id="dots"></div></section>
+<section class="card fam"><div class="famv"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg></div><div><strong>Порука од: Реља и Сташа</strong><span>Видео стиже ускоро ♥</span></div></section>
+<div class="todo"><b>📝 Треба снимити</b><span>Ко: Реља и Сташа</span><span>Шта: Новогодишња и божићна честитка за баку</span><span>Дужина: 30 до 60 секунди, снимљено телефоном усправно</span><span>Поставити на YouTube као „Unlisted” и послати линк</span></div>
+<section class="card kids"><h2>Од Реље и Сташе</h2><div class="kd"><span>🖍️</span><div><strong>Сташин цртеж „Наша зима”</strong><em>стиже ускоро ♥</em></div></div></section>
+<div class="todo"><b>📝 Треба направити</b><span>Сташин цртеж „Наша зима”, фотографија цртежа телефоном</span></div>
+<section class="card"><h2>Дишимо заједно</h2><p class="sub">Изабери вежбу, додирни слику и прати је.</p><div class="bchs">
+<button class="bch on" data-p="belly">Стомак</button><button class="bch" data-p="box">Квадрат</button><button class="bch" data-p="bee">Пчелица</button><button class="bch" data-p="sigh">Уздах</button><button class="bch" data-p="sleep">За сан</button></div>
+<canvas id="br" width="600" height="600"></canvas><p class="brl" id="brl">Додирни за почетак</p><div class="bhow" id="bhow"></div></section>
+<section><h2>Покрет месеца</h2><p class="sub pad">Јутарње буђење, 6 вежби, седећи или стојећи. Додирни „Почни” и прати сат.</p><div class="exs"><article class="exc"><div class="exi"><img src="img/ex/snow.jpg" alt="" loading="lazy"><span class="exn">1/6</span><div class="tm"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="pr" cx="50" cy="50" r="44"/></svg><b>30</b></div></div><h3>Руке напред</h3><p>Испреплети прсте и гурни дланове од себе. Леђа округла, 5 удаха.</p><button class="go">Почни · 30 сек</button></article><article class="exc"><div class="exi"><img src="img/ex/shoulders.jpg" alt="" loading="lazy"><span class="exn">2/6</span><div class="tm"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="pr" cx="50" cy="50" r="44"/></svg><b>30</b></div></div><h3>Кругови раменима</h3><p>Прсти на рамена, лактовима цртај велике кругове. 10 напред, 10 назад.</p><button class="go">Почни · 30 сек</button></article><article class="exc"><div class="exi"><img src="img/ex/namaste.jpg" alt="" loading="lazy"><span class="exn">3/6</span><div class="tm"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="pr" cx="50" cy="50" r="44"/></svg><b>30</b></div></div><h3>Длан о длан</h3><p>Седи усправно и притисни дланове 10 секунди, па опусти. Понови 5 пута.</p><button class="go">Почни · 30 сек</button></article><article class="exc"><div class="exi"><img src="img/ex/twist1.jpg" alt="" loading="lazy"><span class="exn">4/6</span><div class="tm"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="pr" cx="50" cy="50" r="44"/></svg><b>30</b></div></div><h3>Поглед преко рамена</h3><p>Полако окрени главу и рамена удесно, 5 удаха. Па на другу страну.</p><button class="go">Почни · 30 сек</button></article><article class="exc"><div class="exi"><img src="img/ex/twist2.jpg" alt="" loading="lazy"><span class="exn">5/6</span><div class="tm"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="pr" cx="50" cy="50" r="44"/></svg><b>30</b></div></div><h3>Нежно увртање</h3><p>Једна рука иза тебе, друга на колену. Лагано се окрени, без силе.</p><button class="go">Почни · 30 сек</button></article><article class="exc"><div class="exi"><img src="img/ex/sit.jpg" alt="" loading="lazy"><span class="exn">6/6</span><div class="tm"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="pr" cx="50" cy="50" r="44"/></svg><b>30</b></div></div><h3>Минут тишине</h3><p>Шаке на колена, очи затворене. Само дишеш.</p><button class="go">Почни · 30 сек</button></article></div></section>
+<section><h2>Листај фотографије</h2><p class="sub pad">Превуци прстом лево или десно.</p><div class="stack" id="stack"><div class="ph2" style="--r:-3deg"><img src="img/g_cover.jpg" alt=""></div><div class="ph2" style="--r:2deg"><img src="img/g_new_d96fb33d.jpg" alt=""></div><div class="ph2" style="--r:-1deg"><img src="img/g_alt_nov2.jpg" alt=""></div></div><p class="cnt" id="cnt"></p></section>
+<section class="card"><h2>Јога</h2><p class="sub">Простирка, удобна одећа, без журбе.</p><div class="yt" data-id="XoHD2hgCkI8"><img src="img/yt_XoHD2hgCkI8.jpg" alt=""><button aria-label="Пусти"><svg viewBox="0 0 68 48"><path d="M66.5 7.7c-.8-2.9-2.5-5.4-5.4-6.2C55.8.1 34 0 34 0S12.2.1 6.9 1.6C4 2.4 2.3 4.8 1.5 7.7 0 13 0 24 0 24s0 11 1.5 16.3c.8 2.9 2.5 5.4 5.4 6.2C12.2 47.9 34 48 34 48s21.8-.1 27.1-1.6c2.9-.8 4.6-3.2 5.4-6.2C68 35 68 24 68 24s0-11-1.5-16.3z" fill="var(--acc)"/><path d="M45 24 27 14v20" fill="#fff"/></svg></button></div><div class="vt">Јога за врат, рамена и леђа<small>Samo Joga · 17 мин</small></div></section>
+<section class="card"><h2>Мир</h2><p class="sub">Седи удобно, затвори очи, само слушај.</p><div class="yt" data-id="YaUOG6yDfLc"><img src="img/yt_YaUOG6yDfLc.jpg" alt=""><button aria-label="Пусти"><svg viewBox="0 0 68 48"><path d="M66.5 7.7c-.8-2.9-2.5-5.4-5.4-6.2C55.8.1 34 0 34 0S12.2.1 6.9 1.6C4 2.4 2.3 4.8 1.5 7.7 0 13 0 24 0 24s0 11 1.5 16.3c.8 2.9 2.5 5.4 5.4 6.2C12.2 47.9 34 48 34 48s21.8-.1 27.1-1.6c2.9-.8 4.6-3.2 5.4-6.2C68 35 68 24 68 24s0-11-1.5-16.3z" fill="var(--acc)"/><path d="M45 24 27 14v20" fill="#fff"/></svg></button></div><div class="vt">Дубоко дисање за опуштање<small>U Zoni Mira · 13 мин</small></div></section>
+<blockquote class="quote"><p>„Није довољно само живети, рече лептир. Треба имати сунца, слободе и један мали цвет.”</p><cite>Ханс Кристијан Андерсен</cite></blockquote>
+<section class="card"><h2>Из старог албума</h2><p class="sub">Протрљај прстом да откријеш фотографију.</p><div class="scr"><img src="img/old5.jpg" alt=""><canvas id="sc"></canvas></div><p class="acap">Портрет из младости ♥</p><p class="todo sm">📝 Прави натпис: ко је на слици, које године?</p></section>
+<section class="card cof" id="cof"></section>
+<section class="card"><h2>Празници у месецу</h2><ul class="hol"><li><b>6.</b><div><strong>Бадњи дан</strong><span>Дан пред Божић, бадњак и вечера у кругу породице.</span></div></li><li><b>7.</b><div><strong>Божић</strong><span>Рођење Христово. „Мир Божји, Христос се роди!”</span></div></li><li><b>14.</b><div><strong>Мали Божић</strong><span>Свети Василије Велики и српска Нова година.</span></div></li><li><b>19.</b><div><strong>Богојављење</strong><span>Крштење Христово, освећење воде.</span></div></li><li><b>27.</b><div><strong>Савиндан</strong><span>Свети Сава, школска слава.</span></div></li></ul></section>
+<section class="card bd" id="bd"></section>
+<footer><p class="cred">Фотографије вежби: Pexels</p><p class="sig">Воле те Реља, Сташа, Нина и Филип ♥</p><nav><a href="00.html">‹ Децембар</a><a href="index.html">Сви месеци</a><a href="02.html">Фебруар ›</a></nav></footer>
+</main><script>/* 0. five-second intro: the calendar's month motif grows, then flies into its letter */
+(function(){const I=document.getElementById('intro'),c=document.getElementById('ifx'),bm=document.getElementById('bigm');
+function end(){if(I.classList.contains('out'))return;I.classList.add('out');document.body.classList.add('ready');setTimeout(()=>I.remove(),900)}
+I.addEventListener('click',end);setTimeout(end,5000);
+setTimeout(()=>{const t=document.querySelector('#imn .lt>svg');if(!t)return;const a=bm.getBoundingClientRect(),b=t.getBoundingClientRect();
+bm.style.transform='scale(1)';bm.style.animation='none';bm.getBoundingClientRect();bm.style.transform=`translate(${b.left+b.width/2-(a.left+a.width/2)}px,${b.top+b.height/2-(a.top+a.height/2)}px) scale(${b.width/a.width})`;
+setTimeout(()=>{I.classList.add('landed');bm.style.opacity=0},950)},1700);
+requestAnimationFrame(()=>{const r=c.getBoundingClientRect(),D=Math.min(devicePixelRatio||1,2);c.width=r.width*D;c.height=r.height*D;const x=c.getContext('2d'),fx=document.body.dataset.fx;
+const n=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--acc2').trim().slice(1),16),col=`rgba(${n>>16},${n>>8&255},${n&255},.45)`;
+const P=Array.from({length:50},()=>({x:Math.random(),y:Math.random(),v:.15+Math.random()*.35,r:1+Math.random()*2,w:Math.random()*6}));
+(function f(t){if(!I.isConnected)return;x.clearRect(0,0,c.width,c.height);for(const p of P){p.y+=p.v*.003;if(p.y>1.05)p.y=-.05;const X=(p.x+Math.sin(t/1200+p.w)*.03)*c.width,Y=p.y*c.height;x.save();x.translate(X,Y);x.rotate(t/1500+p.w);x.fillStyle=fx=='hearts'&&p.w>3?'rgba(240,140,165,.55)':col;x.beginPath();fx=='petals'?x.ellipse(0,0,p.r*4*D,p.r*2*D,0,0,7):x.arc(0,0,p.r*2*D,0,7);x.fill();x.restore()}requestAnimationFrame(f)})(0)})})();
+const B=document.body,M=+B.dataset.m,CS=getComputedStyle(document.documentElement);
+const ACC=CS.getPropertyValue('--acc').trim(),ACC2=CS.getPropertyValue('--acc2').trim();
+const DPR=Math.min(devicePixelRatio||1,2);
+function fit(c){const r=c.getBoundingClientRect();c.width=r.width*DPR;c.height=r.height*DPR;return c.getContext('2d')}
+function ease(p){return .5-.5*Math.cos(Math.PI*p)}
+function hex(h,a){const n=parseInt(h.slice(1),16);return `rgba(${n>>16},${n>>8&255},${n&255},${a})`}
+/* 1. seasonal effect over the photo */
+(function(){const c=document.getElementById('fx');let x=fit(c);const fx=B.dataset.fx,N=fx=='snow'?70:34,P=[];
+for(let i=0;i<N;i++)P.push({x:Math.random(),y:Math.random(),r:.5+Math.random(),s:.2+Math.random()*.5,w:Math.random()*6});
+function heart(x,s){x.beginPath();x.moveTo(0,s*.3);x.bezierCurveTo(0,0,-s*.5,0,-s*.5,s*.3);x.bezierCurveTo(-s*.5,s*.6,0,s*.8,0,s);x.bezierCurveTo(0,s*.8,s*.5,s*.6,s*.5,s*.3);x.bezierCurveTo(s*.5,0,0,0,0,s*.3);x.fill()}
+function f(t){const W=c.width,H=c.height;x.clearRect(0,0,W,H);
+for(const p of P){p.y+=p.s*.0012;if(p.y>1.05){p.y=-.05;p.x=Math.random()}const px=(p.x+Math.sin(t/1600+p.w)*.02)*W,py=p.y*H;
+x.save();x.translate(px,py);
+if(fx=='snow'){x.fillStyle='rgba(255,255,255,.85)';x.beginPath();x.arc(0,0,p.r*2.6*DPR,0,7);x.fill()}
+else if(fx=='hearts'){x.rotate(Math.sin(t/900+p.w)*.4);x.fillStyle=p.w>3?'rgba(255,255,255,.85)':'rgba(255,170,190,.85)';if(p.w>4.2)heart(x,p.r*14*DPR);else{x.beginPath();x.arc(0,0,p.r*2.4*DPR,0,7);x.fill()}}
+else{x.rotate(t/1400+p.w);x.fillStyle=p.w>3?'rgba(214,190,255,.9)':'rgba(255,255,255,.9)';x.beginPath();x.ellipse(0,0,p.r*7*DPR,p.r*3.6*DPR,0,0,7);x.fill()}
+x.restore()}requestAnimationFrame(f)}requestAnimationFrame(f)})();
+/* 2. daily cards */
+(function(){const box=document.getElementById('days'),cards=[...box.children],dots=document.getElementById('dots');
+cards.forEach(()=>dots.appendChild(document.createElement('i')));
+const now=new Date(),td=now.getMonth()+1==M?now.getDate():1;let k=0;cards.forEach((c,i)=>{if(+c.dataset.d<=td)k=i});
+if(now.getMonth()+1==M)cards[k].classList.add('today');
+const set=i=>[...dots.children].forEach((d,j)=>d.classList.toggle('on',i==j));
+box.scrollLeft=cards[k].offsetLeft-box.offsetLeft-(box.clientWidth-cards[k].clientWidth)/2;set(k);
+box.addEventListener('scroll',()=>{const mid=box.scrollLeft+box.clientWidth/2;let b=0,bd=1e9;cards.forEach((c,i)=>{const d=Math.abs(c.offsetLeft-box.offsetLeft+c.clientWidth/2-mid);if(d<bd){bd=d;b=i}});set(b)},{passive:true})})();
+/* 3. breathing exercises with their own pictures */
+(function(){const c=document.getElementById('br'),x=c.getContext('2d'),L=document.getElementById('brl'),H=document.getElementById('bhow'),chips=document.querySelectorAll('.bch');let on=false,t0=0,mode='belly';
+const EX={
+belly:{v:'flower',p:[['Удах',4,1],['Издах',6,-1]],h:['Једна шака на стомак, друга на груди.','Удиши кроз нос, стомак се надима као балон.','Издиши полако кроз уста, стомак се спушта.','Смирује. Довољно је 3 минута.']},
+box:{v:'square',p:[['Удах',4,1],['Задржи',4,0],['Издах',4,-1],['Пауза',4,0]],h:['Прати тачку по ивицама квадрата.','Свака страна траје 4 секунде.','Удах, задржи, издах, пауза.','Враћа фокус кад су мисли разбацане.']},
+bee:{v:'bee',p:[['Удах',4,1],['Ммммм',8,-1]],h:['Удахни кроз нос.','Издиши затворених уста и брујај „ммм” као пчелица.','Осети вибрацију у лицу и грудима.','Одлично против напетости. 6 до 8 пута.']},
+sigh:{v:'flower',p:[['Удах',3,1],['Још мало',1,2],['Дуг издах',7,-1]],h:['Дубоко удахни кроз нос.','На врху удахни још мало, кратко.','Па дуго издахни кроз уста, као уздах.','2 до 3 пута кад ти је тешко. Делује брзо.']},
+sleep:{v:'moon',p:[['Удах',4,1],['Задржи',7,0],['Издах',8,-1]],h:['Лези удобно у кревету.','Удах 4, задржи 7, издах 8.','Издах кроз уста, тихо „ффф”.','4 круга пред спавање.']}};
+function setH(){H.innerHTML='<ol>'+EX[mode].h.map(t=>`<li>${t}</li>`).join('')+'</ol>'}setH();
+chips.forEach(ch=>ch.onclick=()=>{chips.forEach(o=>o.classList.remove('on'));ch.classList.add('on');mode=ch.dataset.p;on=false;L.textContent='Додирни за почетак';setH()});
+function petals(cx,cy,R,k,t){const n=8;for(let i=0;i<n;i++){const a=i/n*Math.PI*2+t/9000;x.save();x.translate(cx,cy);x.rotate(a);const g=x.createLinearGradient(0,0,0,-R);g.addColorStop(0,hex(ACC,.9));g.addColorStop(1,hex(ACC2,.75));x.fillStyle=g;x.beginPath();x.ellipse(0,-R*.5*k,R*.2*(.6+.4*k),R*.5*k,0,0,7);x.fill();x.restore()}
+x.fillStyle='#fff';x.beginPath();x.arc(cx,cy,R*.24,0,7);x.fill()}
+function draw(t){const W=c.width,cx=W/2,cy=W/2;x.clearRect(0,0,W,W);const E=EX[mode];let k=.3,lab=null,left=0,phase=-1,frac=0,round=0;
+if(on){const T=E.p.reduce((s,p)=>s+p[1],0);const el=(t-t0)/1000;round=Math.floor(el/T)+1;let e=el%T,lvl=.3;
+for(let i=0;i<E.p.length;i++){const p=E.p[i];if(e<p[1]){lab=p[0];left=p[1]-e;frac=e/p[1];phase=i;const q=ease(frac);k=p[2]==1?.3+.6*q:p[2]==2?.9+.1*q:p[2]==-1?lvl-(lvl-.3)*q:lvl;break}e-=p[1];lvl=p[2]==1?.9:p[2]==2?1:p[2]==-1?.3:lvl}
+if(el>180){on=false;L.textContent='Браво! ♥'}}
+if(E.v=='square'){const s=W*.62,x0=cx-s/2,y0=cy-s/2;x.lineWidth=W*.022;x.lineCap='round';x.strokeStyle=hex(ACC2,.25);x.strokeRect(x0,y0,s,s);
+const P=[[x0,y0+s],[x0,y0],[x0+s,y0],[x0+s,y0+s],[x0,y0+s]];let px=P[0][0],py=P[0][1];
+if(phase>=0){x.strokeStyle=ACC;x.beginPath();x.moveTo(...P[0]);for(let i=0;i<phase;i++)x.lineTo(...P[i+1]);const A=P[phase],Bp=P[phase+1];px=A[0]+(Bp[0]-A[0])*frac;py=A[1]+(Bp[1]-A[1])*frac;x.lineTo(px,py);x.stroke()}
+const lbl=[['Удах',x0-W*.06,cy,-Math.PI/2],['Задржи',cx,y0-W*.05,0],['Издах',x0+s+W*.06,cy,Math.PI/2],['Пауза',cx,y0+s+W*.08,0]];x.fillStyle=hex(ACC,.55);x.font=`600 ${W*.045}px Rubik`;x.textAlign='center';
+for(const[tx,lx,ly,r]of lbl){x.save();x.translate(lx,ly);x.rotate(r);x.fillText(tx,0,0);x.restore()}
+x.fillStyle=ACC;x.beginPath();x.arc(px,py,W*.035,0,7);x.fill();x.fillStyle=hex(ACC2,.3);x.beginPath();x.arc(px,py,W*.06,0,7);x.fill()}
+else if(E.v=='moon'){const g=x.createRadialGradient(cx,cy,0,cx,cy,W*.48);g.addColorStop(0,hex(ACC,.95));g.addColorStop(1,hex(ACC,.75));x.fillStyle=g;x.beginPath();x.arc(cx,cy,W*.46,0,7);x.fill();
+for(let i=0;i<24;i++){const a=i*2.4,r=W*(.15+((i*37)%30)/100);x.fillStyle=`rgba(255,255,255,${.3+.5*Math.abs(Math.sin(t/900+i))})`;x.beginPath();x.arc(cx+Math.cos(a)*r,cy+Math.sin(a)*r,W*.006,0,7);x.fill()}
+x.fillStyle='#fff8e1';x.beginPath();x.arc(cx,cy-W*.02,W*.16*(.7+.4*k),0,7);x.fill();x.fillStyle=hex(ACC,.95);x.beginPath();x.arc(cx+W*.07*(.7+.4*k),cy-W*.06,W*.14*(.7+.4*k),0,7);x.fill()}
+else{petals(cx,cy,W*.46,k,t);if(E.v=='bee'&&lab=='Ммммм'){for(let i=0;i<3;i++){const r=((t/600+i/3)%1);x.strokeStyle=hex(ACC2,.5*(1-r));x.lineWidth=W*.01;x.beginPath();x.arc(cx,cy,W*(.2+.28*r),0,7);x.stroke()}}}
+x.textAlign='center';
+if(lab){const dark=E.v=='moon'||E.v=='square';x.fillStyle=E.v=='square'?ACC:dark?'#fff':ACC;
+if(E.v=='moon'){x.font=`700 ${W*.07}px Rubik`;x.fillText(lab,cx,cy+W*.3);x.font=`600 ${W*.06}px Rubik`;x.fillText(Math.ceil(left),cx,cy+W*.39)}
+else if(E.v=='square'){x.font=`700 ${W*.075}px Rubik`;x.fillText(lab,cx,cy+W*.02);x.font=`600 ${W*.055}px Rubik`;x.fillText(Math.ceil(left),cx,cy+W*.1)}
+else{x.font=`800 ${W*.1}px Rubik`;x.fillText(Math.ceil(left),cx,cy+W*.035)}
+L.textContent=E.v=='moon'||E.v=='square'?`Круг ${round}`:`${lab} · круг ${round}`}
+else{x.font=`700 ${W*.065}px Rubik`;x.fillStyle=E.v=='moon'?'#fff':ACC;x.fillText('Почни',cx,E.v=='moon'?cy+W*.32:cy+W*.025)}
+requestAnimationFrame(draw)}
+c.onclick=()=>{on=!on;t0=performance.now();L.textContent=on?'':'Додирни за почетак'};requestAnimationFrame(draw)})();
+/* 4. scratch card for an old photo */
+(function(){const c=document.getElementById('sc');let x;function init(){x=fit(c);const W=c.width,H=c.height;
+const g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,ACC);g.addColorStop(1,ACC2);x.fillStyle=g;x.fillRect(0,0,W,H);
+x.fillStyle='rgba(255,255,255,.18)';for(let i=0;i<40;i++){x.beginPath();x.arc(Math.random()*W,Math.random()*H,(4+Math.random()*14)*DPR,0,7);x.fill()}
+x.fillStyle='#fff';x.textAlign='center';x.font=`700 ${26*DPR}px Rubik`;x.fillText('Протрљај прстом',W/2,H/2);x.font=`${40*DPR}px Caveat`;x.fillText('✦ изненађење ✦',W/2,H/2+44*DPR)}
+document.fonts.ready.then(init);let down=false,last=null;
+function at(e){const r=c.getBoundingClientRect();return[(e.clientX-r.left)*DPR,(e.clientY-r.top)*DPR]}
+function rub(e){if(!down)return;e.preventDefault();const[p,q]=at(e);x.globalCompositeOperation='destination-out';x.lineCap='round';x.lineWidth=60*DPR;x.beginPath();x.moveTo(...(last||[p,q]));x.lineTo(p,q);x.stroke();last=[p,q]}
+c.addEventListener('pointerdown',e=>{down=true;last=null;rub(e)});c.addEventListener('pointermove',rub);addEventListener('pointerup',()=>down=false)})();
+/* 5. next family birthday + confetti */
+(function(){const L=[['маминог рођендана',2,10],['Филиповог рођендана',7,3],['Нининог рођендана',8,21],['Сташиног рођендана',9,6],['Рељиног рођендана',11,27]];
+const now=new Date();now.setHours(0,0,0,0);let best=null;for(const[n,m,d]of L){let t=new Date(now.getFullYear(),m-1,d);if(t<now)t.setFullYear(t.getFullYear()+1);const k=Math.round((t-now)/864e5);if(!best||k<best[1])best=[n,k]}
+const el=document.getElementById('bd');
+if(best[1]==0)el.innerHTML=`<div class="big">🎂</div><div class="who">Срећан рођендан!</div><button id="cfb">Још конфета!</button>`;
+else el.innerHTML=`<div class="sub">До следећег рођендана</div><div class="big">${best[1]}</div><div class="who">${best[1]==1?'дан':'дана'} до ${best[0]}</div><button id="cfb">Мало славља 🎉</button>`;
+document.getElementById('cfb').onclick=conf;if(best[1]==0&&best[0][0]=='м')setTimeout(conf,5600)})();
+function conf(){const c=document.createElement('canvas');c.id='cf';document.body.appendChild(c);const x=fit(c),W=c.width,H=c.height,cols=[ACC,ACC2,'#f5b301','#ff6b8b','#fff'];
+const P=Array.from({length:160},()=>({x:W/2,y:H*.75,vx:(Math.random()-.5)*W*.03,vy:-H*(.015+Math.random()*.025),r:Math.random()*6,c:cols[Math.random()*5|0],s:(4+Math.random()*6)*DPR}));let n=0;
+(function f(){x.clearRect(0,0,W,H);for(const p of P){p.x+=p.vx;p.y+=p.vy;p.vy+=H*.0007;p.vx*=.99;p.r+=.2;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);x.restore()}
+if(++n<200)requestAnimationFrame(f);else c.remove()})()}
+/* 6. YouTube loads only when tapped */
+document.querySelectorAll('.yt').forEach(y=>y.onclick=()=>{y.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${y.dataset.id}?autoplay=1&rel=0&hl=sr" allow="autoplay;encrypted-media;picture-in-picture" allowfullscreen></iframe>`});
+/* 7. Saturday coffee with friends */
+(function(){const wd=new Date().getDay(),left=(6-wd+7)%7,el=document.getElementById('cof');
+el.innerHTML=`<div class="cup">☕</div><h2>${left==0?'Данас је кафа са другарицама!':'Суботња кафа'}</h2><p class="treat">${left==0?'Уживај, мама! ♥':'Још '+left+' '+(left==1?'дан':'дана')+' до кафе са другарицама ♥'}</p>`})();
+/* 8. exercise timers */
+document.querySelectorAll('.exc').forEach(c=>{const b=c.querySelector('.go'),n=c.querySelector('.tm b'),pr=c.querySelector('.pr');let t=null;
+b.onclick=()=>{if(t){clearInterval(t);t=null;c.classList.remove('run');b.textContent='Почни · 30 сек';return}
+let s=30;c.classList.add('run');c.classList.remove('done');b.textContent='Заустави';n.textContent=s;pr.style.strokeDashoffset=0;
+t=setInterval(()=>{s--;n.textContent=s;pr.style.strokeDashoffset=276.5*(1-s/30);if(s<=0){clearInterval(t);t=null;c.classList.remove('run');c.classList.add('done');b.textContent='Браво! ♥ Још једном?';navigator.vibrate&&navigator.vibrate([120,80,120])}},1000)}});
+/* 9. swipeable photo stack */
+(function(){const st=document.getElementById('stack'),cnt=document.getElementById('cnt');const cards=[...st.children];let i=0;
+function lay(){cards.forEach((c,k)=>{const p=(k-i+cards.length)%cards.length;c.style.zIndex=cards.length-p;c.style.transform=`rotate(${p?getComputedStyle(c).getPropertyValue('--r'):'0deg'}) translateY(${p*6}px) scale(${1-p*.03})`;c.style.opacity=p>2?0:1});cnt.textContent=`${i+1} / ${cards.length}`}
+lay();let x0=null,dx=0;const cur=()=>cards[i];
+function next(dir){const c=cur();c.style.transform=`translateX(${dir*520}px) rotate(${dir*12}deg)`;c.style.opacity=0;setTimeout(()=>{i=(i+1)%cards.length;lay()},260)}
+st.addEventListener('pointerdown',e=>{x0=e.clientX;dx=0;cur().style.transition='none';st.setPointerCapture(e.pointerId)});
+st.addEventListener('pointermove',e=>{if(x0==null)return;dx=e.clientX-x0;cur().style.transform=`translateX(${dx}px) rotate(${dx/18}deg)`});
+st.addEventListener('pointerup',()=>{if(x0==null)return;cur().style.transition='';x0=null;if(Math.abs(dx)>70)next(Math.sign(dx));else if(Math.abs(dx)<5)next(-1);else lay()})})();
+</script></body></html>
